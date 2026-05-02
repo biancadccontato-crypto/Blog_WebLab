@@ -1,0 +1,29 @@
+/*seletor por elemento
+cor do conteudo 
+cor de fundo titulo 
+cor de fundo da pagina
+tamanho da fonte 
+formulário:
+form {todos os campos do texto background-color: beige;}
+form password {conteúdo red} 
+*/
+
+body {background-color: antiquewhite;}
+h1 {
+    color: beige;
+    background-color:brown;
+}
+h2 {
+    color: beige;
+    background-color:brown;
+}
+a {font-size: large;
+color: brown;}
+
+#texto1 {background-color: beige;}
+#texto2 {background-color: beige;}
+
+input {background-color: beige;}
+input [name="inputSenha"] {color: red;}
+
+
